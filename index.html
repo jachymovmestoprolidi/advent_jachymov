@@ -430,6 +430,14 @@ a { color: #ffe0a2; }
   .mapa-seznam-karet { grid-template-columns: minmax(0, 1fr); }
   .mapa-karta { padding: 15px; }
 }
+/* Zlaté zvýraznění navigace jen na počítači.
+   Na mobilu zachováváme původní vzhled. */
+@media (min-width: 721px) {
+  .mapa-karta-den { background: #91631f; }
+  .mapa-karta-h { color: #765116; }
+  .mapa-karta-odkaz { background: #91631f; box-shadow: 0 2px 0 #60400e; }
+  .mapa-karta-odkaz:hover, .mapa-karta-odkaz:focus-visible { background: #765116; }
+}
 </style>
 
 
