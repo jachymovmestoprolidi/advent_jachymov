@@ -430,13 +430,26 @@ a { color: #ffe0a2; }
   .mapa-seznam-karet { grid-template-columns: minmax(0, 1fr); }
   .mapa-karta { padding: 15px; }
 }
-/* Zlaté zvýraznění navigace jen na počítači.
-   Na mobilu zachováváme původní vzhled. */
+/* Stejná světlá zlatá jako tlačítko online kartičky – pouze na větších obrazovkách.
+   Mobilní rozložení a barvy se nemění. */
 @media (min-width: 721px) {
-  .mapa-karta-den { background: #91631f; }
-  .mapa-karta-h { color: #765116; }
-  .mapa-karta-odkaz { background: #91631f; box-shadow: 0 2px 0 #60400e; }
-  .mapa-karta-odkaz:hover, .mapa-karta-odkaz:focus-visible { background: #765116; }
+  .mapa-karta-den {
+    background: #e3ae55;
+    color: #2a2117;
+    border: 1px solid #bb8437;
+  }
+  .mapa-karta-h { color: #825612; }
+  .mapa-karta-odkaz {
+    background: #e3ae55;
+    color: #2a2117 !important;
+    border: 1px solid #bb8437;
+    box-shadow: 0 2px 0 #8b642a;
+  }
+  .mapa-karta-odkaz:hover, .mapa-karta-odkaz:focus-visible {
+    background: #f4ca82;
+    color: #2a2117 !important;
+    text-decoration: underline;
+  }
 }
 </style>
 
